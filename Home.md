@@ -1,2 +1,2 @@
-
+[Digital streamer based on a Raspberry Pi and the open home mediaplayer](https://github.com/guussie/PiDS/wiki/Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer)
 [Acknowledgements](https://github.com/guussie/PiDS/wiki/Acknowledgements)
