@@ -6,5 +6,6 @@
 
 [Hardware components](https://github.com/guussie/PiDS/wiki/Hardware-Components)
 
+[Build your hardware](https://github.com/guussie/PiDS/wiki/Build-your-hardware)
 
 
