@@ -2,4 +2,6 @@
 
 [Acknowledgements](https://github.com/guussie/PiDS/wiki/Acknowledgements)
 
+[Software components](https://github.com/guussie/PiDS/wiki/Software-Components)
+
 
