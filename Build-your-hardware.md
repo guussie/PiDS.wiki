@@ -6,4 +6,4 @@ Below you find the diagram for the system.
 
 The AMP can be a Classik Music or basically any other suitable amplifier.
 
-![Solder points for RPi power]([Imgur](http://i.imgur.com/xsEDuhX.jpg))
+![Solder points for RPi power](http://i.imgur.com/xsEDuhX.jpg)
