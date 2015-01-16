@@ -1,1 +1,2 @@
-Welcome to the PiDS wiki!
+
+[Acknowledgements](https://github.com/guussie/PiDS/wiki/Acknowledgements)
