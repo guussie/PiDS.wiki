@@ -1,1 +1,4 @@
 [1. Building a Raspberry Pi based digital streamer using the java ohMediaPlayer](https://github.com/guussie/PiDS/wiki/1.-Digital-Streamer-based-on-a-Raspberry-Pi-and-the-openHome-mediaplayer)
+
+[2. Acknowledgements](https://github.com/guussie/PiDS/wiki/2.-Acknowledgements)
+
