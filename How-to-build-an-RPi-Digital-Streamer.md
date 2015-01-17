@@ -8,5 +8,8 @@
 
 [5. Build your hardware](https://github.com/guussie/PiDS/wiki/5.-Build-your-hardware)
 
+[6. Build your software](https://github.com/guussie/PiDS/wiki/6.-Build-your-software)
+
+
 
 
