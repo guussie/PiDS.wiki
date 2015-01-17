@@ -2,3 +2,6 @@
 
 [2. Acknowledgements](https://github.com/guussie/PiDS/wiki/2.-Acknowledgements)
 
+[3. Hardware components](https://github.com/guussie/PiDS/wiki/3.-Hardware-Components)
+
+
