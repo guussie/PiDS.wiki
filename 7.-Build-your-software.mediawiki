@@ -368,7 +368,7 @@ If you don’t want to use either of the plugins just delete the folders..
 NOTE
 On the latest version of wheezy the Audio did not work, I found this fix
 
-##Fix ALSA Sound problem 
+### Fix potential ALSA Sound problem 
 
 http://www.raspberrypi.org/phpBB3/viewtopic.php?f=66&t=7107
 
