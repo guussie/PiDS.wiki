@@ -4,4 +4,6 @@
 
 [3. Hardware components](https://github.com/guussie/PiDS/wiki/3.-Hardware-Components)
 
+[4. Software components](https://github.com/guussie/PiDS/wiki/4.-Software-Components)
+
 
