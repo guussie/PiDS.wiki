@@ -6,4 +6,7 @@
 
 [4. Software components](https://github.com/guussie/PiDS/wiki/4.-Software-Components)
 
+[5. Build your hardware](https://github.com/guussie/PiDS/wiki/5.-Build-your-hardware)
+
+
 
