@@ -12,6 +12,7 @@
 
 [7. The result](https://github.com/guussie/PiDS/wiki/7.-The-result)
 
+[8. Further optimisation](https://github.com/guussie/PiDS/wiki/8.-Further-optimisation)
 
 
 
