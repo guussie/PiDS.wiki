@@ -8,7 +8,7 @@
 
 [5. Build your hardware](https://github.com/guussie/PiDS/wiki/5.-Build-your-hardware)
 
-[6. Build your software](https://github.com/guussie/PiDS/wiki/6.-Build-your-software)
+[6. Build the software](https://github.com/guussie/PiDS/wiki/6.-Build-the-software)
 
 [7. The result](https://github.com/guussie/PiDS/wiki/7.-The-result)
 
