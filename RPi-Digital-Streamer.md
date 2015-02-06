@@ -6,9 +6,9 @@
 
 [4. Software components](https://github.com/guussie/PiDS/wiki/4.-Software-Components)
 
-[5. Build the hardware](https://github.com/guussie/PiDS/wiki/5.-Build-the-hardware)
+[5. Build the hardware](https://github.com/guussie/PiDS/wiki/5.-Build-your-hardware)
 
-[6. Build the software](https://github.com/guussie/PiDS/wiki/6.-Build-the-software)
+[6. Build the software](https://github.com/guussie/PiDS/wiki/6.-Build-your-software)
 
 [7. The result](https://github.com/guussie/PiDS/wiki/7.-The-result)
 
