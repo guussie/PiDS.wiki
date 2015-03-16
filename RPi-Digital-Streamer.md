@@ -14,4 +14,4 @@
 
 [8. Further optimisation & options](https://github.com/guussie/PiDS/wiki/8.-Further-optimisation-&-options)
 
-[9. PiDS User Manual](https://github.com/guussie/PiDS/wiki/9.-User-Manual)
+[09. How to make various DACs work](https://github.com/guussie/PiDS/wiki/09.-How-to-make-various-DACs-work)
